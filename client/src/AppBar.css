@@ -1,0 +1,22 @@
+.app-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.4rem 0;
+  background: #121214; /* From .top-bar in App.css */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08); /* From .top-bar in App.css */
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 3;
+}
+
+.app-bar-title {
+  font-size: 1.5rem; /* From .top-bar h1 in App.css */
+  margin: 0;
+}
+
+.left-icons, .right-icons {
+  flex-basis: 50px;
+  display: flex;
+}

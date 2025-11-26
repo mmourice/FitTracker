@@ -1,0 +1,32 @@
+.home-screen {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem; /* From .home-view in App.css */
+  flex: 1;
+}
+
+.home-title {
+  margin: 0;
+  font-size: 2rem; /* From .hero h1 in App.css */
+  text-transform: lowercase;
+  text-align: center;
+  padding: 2rem 0; /* Added for spacing */
+}
+
+.menu-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem; /* From .home-actions in App.css */
+}
+
+.menu-button {
+  border: 1px solid rgba(255, 255, 255, 0.12); /* From .home-button in App.css */
+  border-radius: 999px;
+  padding: 1.1rem;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.1rem;
+  background: #1c1c1f;
+  color: #fff;
+  cursor: pointer;
+}
